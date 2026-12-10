@@ -1,0 +1,92 @@
+{
+  "type": "add",
+  "inputs": [
+    {
+      "type": "sin",
+      "input": {
+        "type": "mul",
+        "inputs": [
+          {
+            "type": "round",
+            "input": {
+              "type": "mul",
+              "inputs": [
+                {
+                  "type": "storage",
+                  "storage": "minecraft:trig.math",
+                  "path": "input"
+                },
+                10430.3779296875
+              ]
+            }
+          },
+          9.587388922227547e-05
+        ]
+      }
+    },
+    {
+      "type": "mul",
+      "inputs": [
+        {
+          "type": "sub",
+          "left": {
+            "type": "sub",
+            "left": {
+              "type": "storage",
+              "storage": "minecraft:trig.math",
+              "path": "input"
+            },
+            "right": {
+              "type": "mul",
+              "inputs": [
+                {
+                  "type": "round",
+                  "input": {
+                    "type": "mul",
+                    "inputs": [
+                      {
+                        "type": "storage",
+                        "storage": "minecraft:trig.math",
+                        "path": "input"
+                      },
+                      10430.3779296875
+                    ]
+                  }
+                },
+                9.584426879882812e-05
+              ]
+            }
+          },
+          "right": {
+            "type": "mul",
+            "inputs": [
+              {
+                "type": "round",
+                "input": {
+                  "type": "mul",
+                  "inputs": [
+                    {
+                      "type": "storage",
+                      "storage": "minecraft:trig.math",
+                      "path": "input"
+                    },
+                    10430.3779296875
+                  ]
+                }
+              },
+              2.9530443867997747e-08
+            ]
+          }
+        },
+        {
+          "type": "cos",
+          "input": {
+            "type": "storage",
+            "storage": "minecraft:trig.math",
+            "path": "input"
+          }
+        }
+      ]
+    }
+  ]
+}
