@@ -1,32 +1,29 @@
 {
   "type": "sub",
   "left": {
-    "type": "sin",
+    "type": "cos",
     "input": {
-      "type": "mul",
-      "inputs": [
-        {
-          "type": "add",
-          "inputs": [
-            {
-              "type": "round",
-              "input": {
-                "type": "mul",
-                "inputs": [
-                  {
-                    "type": "storage",
-                    "storage": "minecraft:trig.math",
-                    "path": "input"
-                  },
-                  10430.3779296875
-                ]
-              }
-            },
-            16384
-          ]
-        },
-        9.587388922227547e-05
-      ]
+      "type": "abs",
+      "input": {
+        "type": "mul",
+        "inputs": [
+          {
+            "type": "round",
+            "input": {
+              "type": "mul",
+              "inputs": [
+                {
+                  "type": "storage",
+                  "storage": "minecraft:trig.math",
+                  "path": "input"
+                },
+                1490.0540771484375
+              ]
+            }
+          },
+          0.0006711166352033615
+        ]
+      }
     }
   },
   "right": {
@@ -54,11 +51,11 @@
                       "storage": "minecraft:trig.math",
                       "path": "input"
                     },
-                    10430.3779296875
+                    1490.0540771484375
                   ]
                 }
               },
-              9.584426879882812e-05
+              0.00067138671875
             ]
           }
         },
@@ -75,11 +72,11 @@
                     "storage": "minecraft:trig.math",
                     "path": "input"
                   },
-                  10430.3779296875
+                  1490.0540771484375
                 ]
               }
             },
-            2.9530443867997747e-08
+            -2.701240475744271e-07
           ]
         }
       },
