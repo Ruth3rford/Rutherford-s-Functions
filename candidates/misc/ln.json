@@ -1,0 +1,942 @@
+{
+  "type": "conditional",
+  "condition": {
+    "type": "float_value_check",
+    "value": {
+      "type": "storage",
+      "storage": "minecraft:ln.math",
+      "path": "input"
+    },
+    "test": {
+      "min": 0.1767766952966369,
+      "max": 5.656854249492381
+    }
+  },
+  "on_true": {
+    "type": "conditional",
+    "condition": {
+      "type": "float_value_check",
+      "value": {
+        "type": "storage",
+        "storage": "minecraft:ln.math",
+        "path": "input"
+      },
+      "test": {
+        "max": 1.4142135623730951
+      }
+    },
+    "on_true": {
+      "type": "conditional",
+      "condition": {
+        "type": "float_value_check",
+        "value": {
+          "type": "storage",
+          "storage": "minecraft:ln.math",
+          "path": "input"
+        },
+        "test": {
+          "max": 0.7071067811865476
+        }
+      },
+      "on_true": {
+        "type": "conditional",
+        "condition": {
+          "type": "float_value_check",
+          "value": {
+            "type": "storage",
+            "storage": "minecraft:ln.math",
+            "path": "input"
+          },
+          "test": {
+            "max": 0.3535533905932738
+          }
+        },
+        "on_true": {
+          "type": "sub",
+          "left": -1.3862943649291992,
+          "right": {
+            "type": "sub",
+            "left": -3.809308424251867e-09,
+            "right": {
+              "type": "sub",
+              "left": {
+                "type": "sub",
+                "left": {
+                  "type": "div",
+                  "left": {
+                    "type": "storage",
+                    "storage": "minecraft:ln.math",
+                    "path": "input"
+                  },
+                  "right": 0.25
+                },
+                "right": 1
+              },
+              "right": {
+                "type": "div",
+                "left": {
+                  "type": "pow",
+                  "base": {
+                    "type": "sub",
+                    "left": {
+                      "type": "div",
+                      "left": {
+                        "type": "storage",
+                        "storage": "minecraft:ln.math",
+                        "path": "input"
+                      },
+                      "right": 0.25
+                    },
+                    "right": 1
+                  },
+                  "exponent": 2
+                },
+                "right": {
+                  "type": "sub",
+                  "left": 2,
+                  "right": {
+                    "type": "mul",
+                    "inputs": [
+                      {
+                        "type": "sub",
+                        "left": 1,
+                        "right": {
+                          "type": "div",
+                          "left": {
+                            "type": "storage",
+                            "storage": "minecraft:ln.math",
+                            "path": "input"
+                          },
+                          "right": 0.25
+                        }
+                      },
+                      {
+                        "type": "sub",
+                        "left": 0.9605842774549642,
+                        "right": {
+                          "type": "div",
+                          "left": -0.661802384604562,
+                          "right": {
+                            "type": "sub",
+                            "left": {
+                              "type": "pow",
+                              "base": {
+                                "type": "div",
+                                "left": {
+                                  "type": "storage",
+                                  "storage": "minecraft:ln.math",
+                                  "path": "input"
+                                },
+                                "right": 0.25
+                              },
+                              "exponent": 0.529241533950323
+                            },
+                            "right": -0.7754659486053705
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "on_false": {
+          "type": "sub",
+          "left": -0.6931471824645996,
+          "right": {
+            "type": "sub",
+            "left": -1.9046542121259336e-09,
+            "right": {
+              "type": "sub",
+              "left": {
+                "type": "sub",
+                "left": {
+                  "type": "div",
+                  "left": {
+                    "type": "storage",
+                    "storage": "minecraft:ln.math",
+                    "path": "input"
+                  },
+                  "right": 0.5
+                },
+                "right": 1
+              },
+              "right": {
+                "type": "div",
+                "left": {
+                  "type": "pow",
+                  "base": {
+                    "type": "sub",
+                    "left": {
+                      "type": "div",
+                      "left": {
+                        "type": "storage",
+                        "storage": "minecraft:ln.math",
+                        "path": "input"
+                      },
+                      "right": 0.5
+                    },
+                    "right": 1
+                  },
+                  "exponent": 2
+                },
+                "right": {
+                  "type": "sub",
+                  "left": 2,
+                  "right": {
+                    "type": "mul",
+                    "inputs": [
+                      {
+                        "type": "sub",
+                        "left": 1,
+                        "right": {
+                          "type": "div",
+                          "left": {
+                            "type": "storage",
+                            "storage": "minecraft:ln.math",
+                            "path": "input"
+                          },
+                          "right": 0.5
+                        }
+                      },
+                      {
+                        "type": "sub",
+                        "left": 0.9605842774549642,
+                        "right": {
+                          "type": "div",
+                          "left": -0.661802384604562,
+                          "right": {
+                            "type": "sub",
+                            "left": {
+                              "type": "pow",
+                              "base": {
+                                "type": "div",
+                                "left": {
+                                  "type": "storage",
+                                  "storage": "minecraft:ln.math",
+                                  "path": "input"
+                                },
+                                "right": 0.5
+                              },
+                              "exponent": 0.529241533950323
+                            },
+                            "right": -0.7754659486053705
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "on_false": {
+        "type": "sub",
+        "left": {
+          "type": "sub",
+          "left": {
+            "type": "storage",
+            "storage": "minecraft:ln.math",
+            "path": "input"
+          },
+          "right": 1
+        },
+        "right": {
+          "type": "div",
+          "left": {
+            "type": "pow",
+            "base": {
+              "type": "sub",
+              "left": {
+                "type": "storage",
+                "storage": "minecraft:ln.math",
+                "path": "input"
+              },
+              "right": 1
+            },
+            "exponent": 2
+          },
+          "right": {
+            "type": "sub",
+            "left": 2,
+            "right": {
+              "type": "mul",
+              "inputs": [
+                {
+                  "type": "sub",
+                  "left": 1,
+                  "right": {
+                    "type": "storage",
+                    "storage": "minecraft:ln.math",
+                    "path": "input"
+                  }
+                },
+                {
+                  "type": "sub",
+                  "left": 0.9605842774549642,
+                  "right": {
+                    "type": "div",
+                    "left": -0.661802384604562,
+                    "right": {
+                      "type": "sub",
+                      "left": {
+                        "type": "pow",
+                        "base": {
+                          "type": "storage",
+                          "storage": "minecraft:ln.math",
+                          "path": "input"
+                        },
+                        "exponent": 0.529241533950323
+                      },
+                      "right": -0.7754659486053705
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "on_false": {
+      "type": "conditional",
+      "condition": {
+        "type": "float_value_check",
+        "value": {
+          "type": "storage",
+          "storage": "minecraft:ln.math",
+          "path": "input"
+        },
+        "test": {
+          "max": 2.8284271247461903
+        }
+      },
+      "on_true": {
+        "type": "sub",
+        "left": 0.6931471824645996,
+        "right": {
+          "type": "sub",
+          "left": 1.9046542121259336e-09,
+          "right": {
+            "type": "sub",
+            "left": {
+              "type": "sub",
+              "left": {
+                "type": "div",
+                "left": {
+                  "type": "storage",
+                  "storage": "minecraft:ln.math",
+                  "path": "input"
+                },
+                "right": 2.0
+              },
+              "right": 1
+            },
+            "right": {
+              "type": "div",
+              "left": {
+                "type": "pow",
+                "base": {
+                  "type": "sub",
+                  "left": {
+                    "type": "div",
+                    "left": {
+                      "type": "storage",
+                      "storage": "minecraft:ln.math",
+                      "path": "input"
+                    },
+                    "right": 2.0
+                  },
+                  "right": 1
+                },
+                "exponent": 2
+              },
+              "right": {
+                "type": "sub",
+                "left": 2,
+                "right": {
+                  "type": "mul",
+                  "inputs": [
+                    {
+                      "type": "sub",
+                      "left": 1,
+                      "right": {
+                        "type": "div",
+                        "left": {
+                          "type": "storage",
+                          "storage": "minecraft:ln.math",
+                          "path": "input"
+                        },
+                        "right": 2.0
+                      }
+                    },
+                    {
+                      "type": "sub",
+                      "left": 0.9605842774549642,
+                      "right": {
+                        "type": "div",
+                        "left": -0.661802384604562,
+                        "right": {
+                          "type": "sub",
+                          "left": {
+                            "type": "pow",
+                            "base": {
+                              "type": "div",
+                              "left": {
+                                "type": "storage",
+                                "storage": "minecraft:ln.math",
+                                "path": "input"
+                              },
+                              "right": 2.0
+                            },
+                            "exponent": 0.529241533950323
+                          },
+                          "right": -0.7754659486053705
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "on_false": {
+        "type": "sub",
+        "left": 1.3862943649291992,
+        "right": {
+          "type": "sub",
+          "left": 3.809308424251867e-09,
+          "right": {
+            "type": "sub",
+            "left": {
+              "type": "sub",
+              "left": {
+                "type": "div",
+                "left": {
+                  "type": "storage",
+                  "storage": "minecraft:ln.math",
+                  "path": "input"
+                },
+                "right": 4.0
+              },
+              "right": 1
+            },
+            "right": {
+              "type": "div",
+              "left": {
+                "type": "pow",
+                "base": {
+                  "type": "sub",
+                  "left": {
+                    "type": "div",
+                    "left": {
+                      "type": "storage",
+                      "storage": "minecraft:ln.math",
+                      "path": "input"
+                    },
+                    "right": 4.0
+                  },
+                  "right": 1
+                },
+                "exponent": 2
+              },
+              "right": {
+                "type": "sub",
+                "left": 2,
+                "right": {
+                  "type": "mul",
+                  "inputs": [
+                    {
+                      "type": "sub",
+                      "left": 1,
+                      "right": {
+                        "type": "div",
+                        "left": {
+                          "type": "storage",
+                          "storage": "minecraft:ln.math",
+                          "path": "input"
+                        },
+                        "right": 4.0
+                      }
+                    },
+                    {
+                      "type": "sub",
+                      "left": 0.9605842774549642,
+                      "right": {
+                        "type": "div",
+                        "left": -0.661802384604562,
+                        "right": {
+                          "type": "sub",
+                          "left": {
+                            "type": "pow",
+                            "base": {
+                              "type": "div",
+                              "left": {
+                                "type": "storage",
+                                "storage": "minecraft:ln.math",
+                                "path": "input"
+                              },
+                              "right": 4.0
+                            },
+                            "exponent": 0.529241533950323
+                          },
+                          "right": -0.7754659486053705
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "on_false": {
+    "type": "conditional",
+    "condition": {
+      "type": "float_value_check",
+      "value": {
+        "type": "storage",
+        "storage": "minecraft:ln.math",
+        "path": "input"
+      },
+      "test": {
+        "min": 2.350988701644575e-38,
+        "max": 4.253529586511731e+37
+      }
+    },
+    "on_true": {
+      "type": "conditional",
+      "condition": {
+        "type": "float_value_check",
+        "value": {
+          "type": "storage",
+          "storage": "minecraft:ln.math",
+          "path": "input"
+        },
+        "test": {
+          "min": 2.061153622438558e-09,
+          "max": 485165195.4097903
+        }
+      },
+      "on_true": {
+        "type": "sub",
+        "left": {
+          "type": "div",
+          "left": {
+            "type": "sub",
+            "left": {
+              "type": "pow",
+              "base": {
+                "type": "storage",
+                "storage": "minecraft:ln.math",
+                "path": "input"
+              },
+              "exponent": 3.0517578125e-05
+            },
+            "right": 1
+          },
+          "right": 3.0517578125e-05
+        },
+        "right": {
+          "type": "div",
+          "left": {
+            "type": "sub",
+            "left": {
+              "type": "pow",
+              "base": 6.235149080811617e+27,
+              "exponent": {
+                "type": "div",
+                "left": {
+                  "type": "sub",
+                  "left": {
+                    "type": "pow",
+                    "base": {
+                      "type": "storage",
+                      "storage": "minecraft:ln.math",
+                      "path": "input"
+                    },
+                    "exponent": 3.0517578125e-05
+                  },
+                  "right": 1
+                },
+                "right": 0.001953125
+              }
+            },
+            "right": {
+              "type": "storage",
+              "storage": "minecraft:ln.math",
+              "path": "input"
+            }
+          },
+          "right": {
+            "type": "div",
+            "left": {
+              "type": "sub",
+              "left": {
+                "type": "storage",
+                "storage": "minecraft:ln.math",
+                "path": "input"
+              },
+              "right": {
+                "type": "mul",
+                "inputs": [
+                  -1,
+                  {
+                    "type": "pow",
+                    "base": 6.235149080811617e+27,
+                    "exponent": {
+                      "type": "div",
+                      "left": {
+                        "type": "sub",
+                        "left": {
+                          "type": "pow",
+                          "base": {
+                            "type": "storage",
+                            "storage": "minecraft:ln.math",
+                            "path": "input"
+                          },
+                          "exponent": 3.0517578125e-05
+                        },
+                        "right": 1
+                      },
+                      "right": 0.001953125
+                    }
+                  }
+                ]
+              }
+            },
+            "right": 2
+          }
+        }
+      },
+      "on_false": {
+        "type": "sub",
+        "left": {
+          "type": "div",
+          "left": {
+            "type": "sub",
+            "left": {
+              "type": "pow",
+              "base": {
+                "type": "storage",
+                "storage": "minecraft:ln.math",
+                "path": "input"
+              },
+              "exponent": 3.814697265625e-06
+            },
+            "right": 1
+          },
+          "right": 3.814697265625e-06
+        },
+        "right": {
+          "type": "div",
+          "left": {
+            "type": "sub",
+            "left": {
+              "type": "pow",
+              "base": 6.235149080811617e+27,
+              "exponent": {
+                "type": "div",
+                "left": {
+                  "type": "sub",
+                  "left": {
+                    "type": "pow",
+                    "base": {
+                      "type": "storage",
+                      "storage": "minecraft:ln.math",
+                      "path": "input"
+                    },
+                    "exponent": 3.814697265625e-06
+                  },
+                  "right": 1
+                },
+                "right": 0.000244140625
+              }
+            },
+            "right": {
+              "type": "storage",
+              "storage": "minecraft:ln.math",
+              "path": "input"
+            }
+          },
+          "right": {
+            "type": "div",
+            "left": {
+              "type": "sub",
+              "left": {
+                "type": "storage",
+                "storage": "minecraft:ln.math",
+                "path": "input"
+              },
+              "right": {
+                "type": "mul",
+                "inputs": [
+                  -1,
+                  {
+                    "type": "pow",
+                    "base": 6.235149080811617e+27,
+                    "exponent": {
+                      "type": "div",
+                      "left": {
+                        "type": "sub",
+                        "left": {
+                          "type": "pow",
+                          "base": {
+                            "type": "storage",
+                            "storage": "minecraft:ln.math",
+                            "path": "input"
+                          },
+                          "exponent": 3.814697265625e-06
+                        },
+                        "right": 1
+                      },
+                      "right": 0.000244140625
+                    }
+                  }
+                ]
+              }
+            },
+            "right": 2
+          }
+        }
+      }
+    },
+    "on_false": {
+      "type": "conditional",
+      "condition": {
+        "type": "float_value_check",
+        "value": {
+          "type": "storage",
+          "storage": "minecraft:ln.math",
+          "path": "input"
+        },
+        "test": {
+          "min": 1
+        }
+      },
+      "on_true": {
+        "type": "sub",
+        "left": {
+          "type": "div",
+          "left": {
+            "type": "sub",
+            "left": {
+              "type": "pow",
+              "base": {
+                "type": "storage",
+                "storage": "minecraft:ln.math",
+                "path": "input"
+              },
+              "exponent": 3.814697265625e-06
+            },
+            "right": 1
+          },
+          "right": 3.814697265625e-06
+        },
+        "right": {
+          "type": "div",
+          "left": {
+            "type": "sub",
+            "left": {
+              "type": "pow",
+              "base": 6.235149080811617e+27,
+              "exponent": {
+                "type": "sub",
+                "left": {
+                  "type": "div",
+                  "left": {
+                    "type": "sub",
+                    "left": {
+                      "type": "pow",
+                      "base": {
+                        "type": "storage",
+                        "storage": "minecraft:ln.math",
+                        "path": "input"
+                      },
+                      "exponent": 3.814697265625e-06
+                    },
+                    "right": 1
+                  },
+                  "right": 0.000244140625
+                },
+                "right": 1
+              }
+            },
+            "right": {
+              "type": "div",
+              "left": {
+                "type": "storage",
+                "storage": "minecraft:ln.math",
+                "path": "input"
+              },
+              "right": 6.235149080811617e+27
+            }
+          },
+          "right": {
+            "type": "div",
+            "left": {
+              "type": "sub",
+              "left": {
+                "type": "div",
+                "left": {
+                  "type": "storage",
+                  "storage": "minecraft:ln.math",
+                  "path": "input"
+                },
+                "right": 6.235149080811617e+27
+              },
+              "right": {
+                "type": "mul",
+                "inputs": [
+                  -1,
+                  {
+                    "type": "pow",
+                    "base": 6.235149080811617e+27,
+                    "exponent": {
+                      "type": "sub",
+                      "left": {
+                        "type": "div",
+                        "left": {
+                          "type": "sub",
+                          "left": {
+                            "type": "pow",
+                            "base": {
+                              "type": "storage",
+                              "storage": "minecraft:ln.math",
+                              "path": "input"
+                            },
+                            "exponent": 3.814697265625e-06
+                          },
+                          "right": 1
+                        },
+                        "right": 0.000244140625
+                      },
+                      "right": 1
+                    }
+                  }
+                ]
+              }
+            },
+            "right": 2
+          }
+        }
+      },
+      "on_false": {
+        "type": "sub",
+        "left": {
+          "type": "div",
+          "left": {
+            "type": "sub",
+            "left": {
+              "type": "pow",
+              "base": {
+                "type": "storage",
+                "storage": "minecraft:ln.math",
+                "path": "input"
+              },
+              "exponent": 3.814697265625e-06
+            },
+            "right": 1
+          },
+          "right": 3.814697265625e-06
+        },
+        "right": {
+          "type": "div",
+          "left": {
+            "type": "sub",
+            "left": {
+              "type": "pow",
+              "base": 6.235149080811617e+27,
+              "exponent": {
+                "type": "sub",
+                "left": {
+                  "type": "div",
+                  "left": {
+                    "type": "sub",
+                    "left": {
+                      "type": "pow",
+                      "base": {
+                        "type": "storage",
+                        "storage": "minecraft:ln.math",
+                        "path": "input"
+                      },
+                      "exponent": 3.814697265625e-06
+                    },
+                    "right": 1
+                  },
+                  "right": 0.000244140625
+                },
+                "right": -1
+              }
+            },
+            "right": {
+              "type": "div",
+              "left": {
+                "type": "storage",
+                "storage": "minecraft:ln.math",
+                "path": "input"
+              },
+              "right": 1.603810890548638e-28
+            }
+          },
+          "right": {
+            "type": "div",
+            "left": {
+              "type": "sub",
+              "left": {
+                "type": "div",
+                "left": {
+                  "type": "storage",
+                  "storage": "minecraft:ln.math",
+                  "path": "input"
+                },
+                "right": 1.603810890548638e-28
+              },
+              "right": {
+                "type": "mul",
+                "inputs": [
+                  -1,
+                  {
+                    "type": "pow",
+                    "base": 6.235149080811617e+27,
+                    "exponent": {
+                      "type": "sub",
+                      "left": {
+                        "type": "div",
+                        "left": {
+                          "type": "sub",
+                          "left": {
+                            "type": "pow",
+                            "base": {
+                              "type": "storage",
+                              "storage": "minecraft:ln.math",
+                              "path": "input"
+                            },
+                            "exponent": 3.814697265625e-06
+                          },
+                          "right": 1
+                        },
+                        "right": 0.000244140625
+                      },
+                      "right": -1
+                    }
+                  }
+                ]
+              }
+            },
+            "right": 2
+          }
+        }
+      }
+    }
+  }
+}

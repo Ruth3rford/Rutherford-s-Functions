@@ -1,0 +1,1710 @@
+{
+  "type": "conditional",
+  "condition": {
+    "type": "float_value_check",
+    "value": {
+      "type": "storage",
+      "storage": "gamma.math",
+      "path": "input"
+    },
+    "test": {
+      "min": -2.9802322387695312e-08,
+      "max": 2.9802322387695312e-08
+    }
+  },
+  "on_true": {
+    "type": "conditional",
+    "condition": {
+      "type": "float_value_check",
+      "value": {
+        "type": "storage",
+        "storage": "gamma.math",
+        "path": "input"
+      },
+      "test": {
+        "min": 0,
+        "max": 0
+      }
+    },
+    "on_true": {
+      "type": "sqrt",
+      "input": -1
+    },
+    "on_false": {
+      "type": "div",
+      "left": 1,
+      "right": {
+        "type": "storage",
+        "storage": "gamma.math",
+        "path": "input"
+      }
+    }
+  },
+  "on_false": {
+    "type": "conditional",
+    "condition": {
+      "type": "float_value_check",
+      "value": {
+        "type": "storage",
+        "storage": "gamma.math",
+        "path": "input"
+      },
+      "test": {
+        "min": 0
+      }
+    },
+    "on_true": {
+      "type": "conditional",
+      "condition": {
+        "type": "float_value_check",
+        "value": {
+          "type": "storage",
+          "storage": "gamma.math",
+          "path": "input"
+        },
+        "test": {
+          "min": 35.04010009765625
+        }
+      },
+      "on_true": {
+        "type": "pow",
+        "base": 2,
+        "exponent": 128
+      },
+      "on_false": {
+        "type": "conditional",
+        "condition": {
+          "type": "float_value_check",
+          "value": {
+            "type": "storage",
+            "storage": "gamma.math",
+            "path": "input"
+          },
+          "test": {
+            "max": 0.5
+          }
+        },
+        "on_true": {
+          "type": "div",
+          "left": {
+            "type": "mul",
+            "inputs": [
+              {
+                "type": "mul",
+                "inputs": [
+                  {
+                    "type": "mul",
+                    "inputs": [
+                      {
+                        "type": "div",
+                        "left": {
+                          "type": "sub",
+                          "left": {
+                            "type": "mul",
+                            "inputs": [
+                              {
+                                "type": "sub",
+                                "left": {
+                                  "type": "mul",
+                                  "inputs": [
+                                    {
+                                      "type": "sub",
+                                      "left": {
+                                        "type": "mul",
+                                        "inputs": [
+                                          {
+                                            "type": "sub",
+                                            "left": {
+                                              "type": "mul",
+                                              "inputs": [
+                                                {
+                                                  "type": "sub",
+                                                  "left": {
+                                                    "type": "mul",
+                                                    "inputs": [
+                                                      2.5066285851525696,
+                                                      {
+                                                        "type": "sub",
+                                                        "left": {
+                                                          "type": "storage",
+                                                          "storage": "gamma.math",
+                                                          "path": "input"
+                                                        },
+                                                        "right": -1
+                                                      }
+                                                    ]
+                                                  },
+                                                  "right": -27.51920151974554
+                                                },
+                                                {
+                                                  "type": "sub",
+                                                  "left": {
+                                                    "type": "storage",
+                                                    "storage": "gamma.math",
+                                                    "path": "input"
+                                                  },
+                                                  "right": -1
+                                                }
+                                              ]
+                                            },
+                                            "right": -112.25265478836681
+                                          },
+                                          {
+                                            "type": "sub",
+                                            "left": {
+                                              "type": "storage",
+                                              "storage": "gamma.math",
+                                              "path": "input"
+                                            },
+                                            "right": -1
+                                          }
+                                        ]
+                                      },
+                                      "right": -211.097109302851
+                                    },
+                                    {
+                                      "type": "sub",
+                                      "left": {
+                                        "type": "storage",
+                                        "storage": "gamma.math",
+                                        "path": "input"
+                                      },
+                                      "right": -1
+                                    }
+                                  ]
+                                },
+                                "right": -182.52489625958944
+                              },
+                              {
+                                "type": "sub",
+                                "left": {
+                                  "type": "storage",
+                                  "storage": "gamma.math",
+                                  "path": "input"
+                                },
+                                "right": -1
+                              }
+                            ]
+                          },
+                          "right": -58.52061591769096
+                        },
+                        "right": {
+                          "type": "mul",
+                          "inputs": [
+                            {
+                              "type": "sub",
+                              "left": {
+                                "type": "mul",
+                                "inputs": [
+                                  {
+                                    "type": "sub",
+                                    "left": {
+                                      "type": "mul",
+                                      "inputs": [
+                                        {
+                                          "type": "sub",
+                                          "left": {
+                                            "type": "mul",
+                                            "inputs": [
+                                              {
+                                                "type": "sub",
+                                                "left": {
+                                                  "type": "sub",
+                                                  "left": {
+                                                    "type": "storage",
+                                                    "storage": "gamma.math",
+                                                    "path": "input"
+                                                  },
+                                                  "right": -1
+                                                },
+                                                "right": -10.0
+                                              },
+                                              {
+                                                "type": "sub",
+                                                "left": {
+                                                  "type": "storage",
+                                                  "storage": "gamma.math",
+                                                  "path": "input"
+                                                },
+                                                "right": -1
+                                              }
+                                            ]
+                                          },
+                                          "right": -35.0
+                                        },
+                                        {
+                                          "type": "sub",
+                                          "left": {
+                                            "type": "storage",
+                                            "storage": "gamma.math",
+                                            "path": "input"
+                                          },
+                                          "right": -1
+                                        }
+                                      ]
+                                    },
+                                    "right": -50.0
+                                  },
+                                  {
+                                    "type": "sub",
+                                    "left": {
+                                      "type": "storage",
+                                      "storage": "gamma.math",
+                                      "path": "input"
+                                    },
+                                    "right": -1
+                                  }
+                                ]
+                              },
+                              "right": -24.0
+                            },
+                            {
+                              "type": "sub",
+                              "left": {
+                                "type": "storage",
+                                "storage": "gamma.math",
+                                "path": "input"
+                              },
+                              "right": -1
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "pow",
+                        "base": 6.235149080811617e+27,
+                        "exponent": {
+                          "type": "div",
+                          "left": {
+                            "type": "sub",
+                            "left": {
+                              "type": "sub",
+                              "left": {
+                                "type": "storage",
+                                "storage": "gamma.math",
+                                "path": "input"
+                              },
+                              "right": -1
+                            },
+                            "right": -0.9284561350941658
+                          },
+                          "right": -64.0
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "pow",
+                    "base": {
+                      "type": "sub",
+                      "left": {
+                        "type": "sub",
+                        "left": {
+                          "type": "storage",
+                          "storage": "gamma.math",
+                          "path": "input"
+                        },
+                        "right": -1
+                      },
+                      "right": -0.9284561350941658
+                    },
+                    "exponent": {
+                      "type": "sub",
+                      "left": {
+                        "type": "div",
+                        "left": {
+                          "type": "sub",
+                          "left": {
+                            "type": "storage",
+                            "storage": "gamma.math",
+                            "path": "input"
+                          },
+                          "right": -1
+                        },
+                        "right": 2.0
+                      },
+                      "right": 0.25
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "pow",
+                "base": {
+                  "type": "sub",
+                  "left": {
+                    "type": "sub",
+                    "left": {
+                      "type": "storage",
+                      "storage": "gamma.math",
+                      "path": "input"
+                    },
+                    "right": -1
+                  },
+                  "right": -0.9284561350941658
+                },
+                "exponent": {
+                  "type": "sub",
+                  "left": {
+                    "type": "div",
+                    "left": {
+                      "type": "sub",
+                      "left": {
+                        "type": "storage",
+                        "storage": "gamma.math",
+                        "path": "input"
+                      },
+                      "right": -1
+                    },
+                    "right": 2.0
+                  },
+                  "right": 0.25
+                }
+              }
+            ]
+          },
+          "right": {
+            "type": "storage",
+            "storage": "gamma.math",
+            "path": "input"
+          }
+        },
+        "on_false": {
+          "type": "mul",
+          "inputs": [
+            {
+              "type": "mul",
+              "inputs": [
+                {
+                  "type": "mul",
+                  "inputs": [
+                    {
+                      "type": "div",
+                      "left": {
+                        "type": "sub",
+                        "left": {
+                          "type": "mul",
+                          "inputs": [
+                            {
+                              "type": "sub",
+                              "left": {
+                                "type": "mul",
+                                "inputs": [
+                                  {
+                                    "type": "sub",
+                                    "left": {
+                                      "type": "mul",
+                                      "inputs": [
+                                        {
+                                          "type": "sub",
+                                          "left": {
+                                            "type": "mul",
+                                            "inputs": [
+                                              {
+                                                "type": "sub",
+                                                "left": {
+                                                  "type": "mul",
+                                                  "inputs": [
+                                                    2.5066285851525696,
+                                                    {
+                                                      "type": "storage",
+                                                      "storage": "gamma.math",
+                                                      "path": "input"
+                                                    }
+                                                  ]
+                                                },
+                                                "right": -27.51920151974554
+                                              },
+                                              {
+                                                "type": "storage",
+                                                "storage": "gamma.math",
+                                                "path": "input"
+                                              }
+                                            ]
+                                          },
+                                          "right": -112.25265478836681
+                                        },
+                                        {
+                                          "type": "storage",
+                                          "storage": "gamma.math",
+                                          "path": "input"
+                                        }
+                                      ]
+                                    },
+                                    "right": -211.097109302851
+                                  },
+                                  {
+                                    "type": "storage",
+                                    "storage": "gamma.math",
+                                    "path": "input"
+                                  }
+                                ]
+                              },
+                              "right": -182.52489625958944
+                            },
+                            {
+                              "type": "storage",
+                              "storage": "gamma.math",
+                              "path": "input"
+                            }
+                          ]
+                        },
+                        "right": -58.52061591769096
+                      },
+                      "right": {
+                        "type": "mul",
+                        "inputs": [
+                          {
+                            "type": "sub",
+                            "left": {
+                              "type": "mul",
+                              "inputs": [
+                                {
+                                  "type": "sub",
+                                  "left": {
+                                    "type": "mul",
+                                    "inputs": [
+                                      {
+                                        "type": "sub",
+                                        "left": {
+                                          "type": "mul",
+                                          "inputs": [
+                                            {
+                                              "type": "sub",
+                                              "left": {
+                                                "type": "storage",
+                                                "storage": "gamma.math",
+                                                "path": "input"
+                                              },
+                                              "right": -10.0
+                                            },
+                                            {
+                                              "type": "storage",
+                                              "storage": "gamma.math",
+                                              "path": "input"
+                                            }
+                                          ]
+                                        },
+                                        "right": -35.0
+                                      },
+                                      {
+                                        "type": "storage",
+                                        "storage": "gamma.math",
+                                        "path": "input"
+                                      }
+                                    ]
+                                  },
+                                  "right": -50.0
+                                },
+                                {
+                                  "type": "storage",
+                                  "storage": "gamma.math",
+                                  "path": "input"
+                                }
+                              ]
+                            },
+                            "right": -24.0
+                          },
+                          {
+                            "type": "storage",
+                            "storage": "gamma.math",
+                            "path": "input"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "pow",
+                      "base": 6.235149080811617e+27,
+                      "exponent": {
+                        "type": "div",
+                        "left": {
+                          "type": "sub",
+                          "left": {
+                            "type": "storage",
+                            "storage": "gamma.math",
+                            "path": "input"
+                          },
+                          "right": -0.9284561350941658
+                        },
+                        "right": -64.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "pow",
+                  "base": {
+                    "type": "sub",
+                    "left": {
+                      "type": "storage",
+                      "storage": "gamma.math",
+                      "path": "input"
+                    },
+                    "right": -0.9284561350941658
+                  },
+                  "exponent": {
+                    "type": "sub",
+                    "left": {
+                      "type": "div",
+                      "left": {
+                        "type": "storage",
+                        "storage": "gamma.math",
+                        "path": "input"
+                      },
+                      "right": 2.0
+                    },
+                    "right": 0.25
+                  }
+                }
+              ]
+            },
+            {
+              "type": "pow",
+              "base": {
+                "type": "sub",
+                "left": {
+                  "type": "storage",
+                  "storage": "gamma.math",
+                  "path": "input"
+                },
+                "right": -0.9284561350941658
+              },
+              "exponent": {
+                "type": "sub",
+                "left": {
+                  "type": "div",
+                  "left": {
+                    "type": "storage",
+                    "storage": "gamma.math",
+                    "path": "input"
+                  },
+                  "right": 2.0
+                },
+                "right": 0.25
+              }
+            }
+          ]
+        }
+      }
+    },
+    "on_false": {
+      "type": "conditional",
+      "condition": {
+        "type": "float_value_check",
+        "value": {
+          "type": "mod",
+          "left": {
+            "type": "storage",
+            "storage": "gamma.math",
+            "path": "input"
+          },
+          "right": 1
+        },
+        "test": {
+          "min": 0,
+          "max": 0
+        }
+      },
+      "on_true": {
+        "type": "sqrt",
+        "input": -1
+      },
+      "on_false": {
+        "type": "conditional",
+        "condition": {
+          "type": "float_value_check",
+          "value": {
+            "type": "storage",
+            "storage": "gamma.math",
+            "path": "input"
+          },
+          "test": {
+            "min": -32
+          }
+        },
+        "on_true": {
+          "type": "div",
+          "left": {
+            "type": "div",
+            "left": 1,
+            "right": {
+              "type": "mul",
+              "inputs": [
+                {
+                  "type": "pow",
+                  "base": -1,
+                  "exponent": {
+                    "type": "round",
+                    "input": {
+                      "type": "storage",
+                      "storage": "gamma.math",
+                      "path": "input"
+                    }
+                  }
+                },
+                {
+                  "type": "add",
+                  "inputs": [
+                    {
+                      "type": "sub",
+                      "left": {
+                        "type": "storage",
+                        "storage": "gamma.math",
+                        "path": "input"
+                      },
+                      "right": {
+                        "type": "round",
+                        "input": {
+                          "type": "storage",
+                          "storage": "gamma.math",
+                          "path": "input"
+                        }
+                      }
+                    },
+                    {
+                      "type": "mul",
+                      "inputs": [
+                        {
+                          "type": "pow",
+                          "base": {
+                            "type": "sub",
+                            "left": {
+                              "type": "storage",
+                              "storage": "gamma.math",
+                              "path": "input"
+                            },
+                            "right": {
+                              "type": "round",
+                              "input": {
+                                "type": "storage",
+                                "storage": "gamma.math",
+                                "path": "input"
+                              }
+                            }
+                          },
+                          "exponent": 3
+                        },
+                        {
+                          "type": "sub",
+                          "left": {
+                            "type": "mul",
+                            "inputs": [
+                              {
+                                "type": "pow",
+                                "base": {
+                                  "type": "sub",
+                                  "left": {
+                                    "type": "storage",
+                                    "storage": "gamma.math",
+                                    "path": "input"
+                                  },
+                                  "right": {
+                                    "type": "round",
+                                    "input": {
+                                      "type": "storage",
+                                      "storage": "gamma.math",
+                                      "path": "input"
+                                    }
+                                  }
+                                },
+                                "exponent": 2
+                              },
+                              {
+                                "type": "sub",
+                                "left": {
+                                  "type": "mul",
+                                  "inputs": [
+                                    {
+                                      "type": "pow",
+                                      "base": {
+                                        "type": "sub",
+                                        "left": {
+                                          "type": "storage",
+                                          "storage": "gamma.math",
+                                          "path": "input"
+                                        },
+                                        "right": {
+                                          "type": "round",
+                                          "input": {
+                                            "type": "storage",
+                                            "storage": "gamma.math",
+                                            "path": "input"
+                                          }
+                                        }
+                                      },
+                                      "exponent": 2
+                                    },
+                                    {
+                                      "type": "sub",
+                                      "left": {
+                                        "type": "mul",
+                                        "inputs": [
+                                          {
+                                            "type": "pow",
+                                            "base": {
+                                              "type": "sub",
+                                              "left": {
+                                                "type": "storage",
+                                                "storage": "gamma.math",
+                                                "path": "input"
+                                              },
+                                              "right": {
+                                                "type": "round",
+                                                "input": {
+                                                  "type": "storage",
+                                                  "storage": "gamma.math",
+                                                  "path": "input"
+                                                }
+                                              }
+                                            },
+                                            "exponent": 2
+                                          },
+                                          {
+                                            "type": "sub",
+                                            "left": {
+                                              "type": "mul",
+                                              "inputs": [
+                                                {
+                                                  "type": "pow",
+                                                  "base": {
+                                                    "type": "sub",
+                                                    "left": {
+                                                      "type": "storage",
+                                                      "storage": "gamma.math",
+                                                      "path": "input"
+                                                    },
+                                                    "right": {
+                                                      "type": "round",
+                                                      "input": {
+                                                        "type": "storage",
+                                                        "storage": "gamma.math",
+                                                        "path": "input"
+                                                      }
+                                                    }
+                                                  },
+                                                  "exponent": 2
+                                                },
+                                                {
+                                                  "type": "sub",
+                                                  "left": {
+                                                    "type": "mul",
+                                                    "inputs": [
+                                                      {
+                                                        "type": "pow",
+                                                        "base": {
+                                                          "type": "sub",
+                                                          "left": {
+                                                            "type": "storage",
+                                                            "storage": "gamma.math",
+                                                            "path": "input"
+                                                          },
+                                                          "right": {
+                                                            "type": "round",
+                                                            "input": {
+                                                              "type": "storage",
+                                                              "storage": "gamma.math",
+                                                              "path": "input"
+                                                            }
+                                                          }
+                                                        },
+                                                        "exponent": 2
+                                                      },
+                                                      0.00014842879303107092
+                                                    ]
+                                                  },
+                                                  "right": 0.0023460810354558226
+                                                }
+                                              ]
+                                            },
+                                            "right": -0.02614784781765479
+                                          }
+                                        ]
+                                      },
+                                      "right": 0.1907518241220842
+                                    }
+                                  ]
+                                },
+                                "right": -0.8117424252833535
+                              }
+                            ]
+                          },
+                          "right": 1.6449340668482264
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "right": {
+            "type": "mul",
+            "inputs": [
+              {
+                "type": "mul",
+                "inputs": [
+                  {
+                    "type": "mul",
+                    "inputs": [
+                      {
+                        "type": "div",
+                        "left": {
+                          "type": "sub",
+                          "left": {
+                            "type": "mul",
+                            "inputs": [
+                              {
+                                "type": "sub",
+                                "left": {
+                                  "type": "mul",
+                                  "inputs": [
+                                    {
+                                      "type": "sub",
+                                      "left": {
+                                        "type": "mul",
+                                        "inputs": [
+                                          {
+                                            "type": "sub",
+                                            "left": {
+                                              "type": "mul",
+                                              "inputs": [
+                                                {
+                                                  "type": "sub",
+                                                  "left": {
+                                                    "type": "mul",
+                                                    "inputs": [
+                                                      2.5066285851525696,
+                                                      {
+                                                        "type": "sub",
+                                                        "left": 1,
+                                                        "right": {
+                                                          "type": "storage",
+                                                          "storage": "gamma.math",
+                                                          "path": "input"
+                                                        }
+                                                      }
+                                                    ]
+                                                  },
+                                                  "right": -27.51920151974554
+                                                },
+                                                {
+                                                  "type": "sub",
+                                                  "left": 1,
+                                                  "right": {
+                                                    "type": "storage",
+                                                    "storage": "gamma.math",
+                                                    "path": "input"
+                                                  }
+                                                }
+                                              ]
+                                            },
+                                            "right": -112.25265478836681
+                                          },
+                                          {
+                                            "type": "sub",
+                                            "left": 1,
+                                            "right": {
+                                              "type": "storage",
+                                              "storage": "gamma.math",
+                                              "path": "input"
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      "right": -211.097109302851
+                                    },
+                                    {
+                                      "type": "sub",
+                                      "left": 1,
+                                      "right": {
+                                        "type": "storage",
+                                        "storage": "gamma.math",
+                                        "path": "input"
+                                      }
+                                    }
+                                  ]
+                                },
+                                "right": -182.52489625958944
+                              },
+                              {
+                                "type": "sub",
+                                "left": 1,
+                                "right": {
+                                  "type": "storage",
+                                  "storage": "gamma.math",
+                                  "path": "input"
+                                }
+                              }
+                            ]
+                          },
+                          "right": -58.52061591769096
+                        },
+                        "right": {
+                          "type": "mul",
+                          "inputs": [
+                            {
+                              "type": "sub",
+                              "left": {
+                                "type": "mul",
+                                "inputs": [
+                                  {
+                                    "type": "sub",
+                                    "left": {
+                                      "type": "mul",
+                                      "inputs": [
+                                        {
+                                          "type": "sub",
+                                          "left": {
+                                            "type": "mul",
+                                            "inputs": [
+                                              {
+                                                "type": "sub",
+                                                "left": {
+                                                  "type": "sub",
+                                                  "left": 1,
+                                                  "right": {
+                                                    "type": "storage",
+                                                    "storage": "gamma.math",
+                                                    "path": "input"
+                                                  }
+                                                },
+                                                "right": -10.0
+                                              },
+                                              {
+                                                "type": "sub",
+                                                "left": 1,
+                                                "right": {
+                                                  "type": "storage",
+                                                  "storage": "gamma.math",
+                                                  "path": "input"
+                                                }
+                                              }
+                                            ]
+                                          },
+                                          "right": -35.0
+                                        },
+                                        {
+                                          "type": "sub",
+                                          "left": 1,
+                                          "right": {
+                                            "type": "storage",
+                                            "storage": "gamma.math",
+                                            "path": "input"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "right": -50.0
+                                  },
+                                  {
+                                    "type": "sub",
+                                    "left": 1,
+                                    "right": {
+                                      "type": "storage",
+                                      "storage": "gamma.math",
+                                      "path": "input"
+                                    }
+                                  }
+                                ]
+                              },
+                              "right": -24.0
+                            },
+                            {
+                              "type": "sub",
+                              "left": 1,
+                              "right": {
+                                "type": "storage",
+                                "storage": "gamma.math",
+                                "path": "input"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "pow",
+                        "base": 6.235149080811617e+27,
+                        "exponent": {
+                          "type": "div",
+                          "left": {
+                            "type": "sub",
+                            "left": {
+                              "type": "sub",
+                              "left": 1,
+                              "right": {
+                                "type": "storage",
+                                "storage": "gamma.math",
+                                "path": "input"
+                              }
+                            },
+                            "right": -0.9284561350941658
+                          },
+                          "right": -64.0
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "pow",
+                    "base": {
+                      "type": "sub",
+                      "left": {
+                        "type": "sub",
+                        "left": 1,
+                        "right": {
+                          "type": "storage",
+                          "storage": "gamma.math",
+                          "path": "input"
+                        }
+                      },
+                      "right": -0.9284561350941658
+                    },
+                    "exponent": {
+                      "type": "sub",
+                      "left": {
+                        "type": "div",
+                        "left": {
+                          "type": "sub",
+                          "left": 1,
+                          "right": {
+                            "type": "storage",
+                            "storage": "gamma.math",
+                            "path": "input"
+                          }
+                        },
+                        "right": 2.0
+                      },
+                      "right": 0.25
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "pow",
+                "base": {
+                  "type": "sub",
+                  "left": {
+                    "type": "sub",
+                    "left": 1,
+                    "right": {
+                      "type": "storage",
+                      "storage": "gamma.math",
+                      "path": "input"
+                    }
+                  },
+                  "right": -0.9284561350941658
+                },
+                "exponent": {
+                  "type": "sub",
+                  "left": {
+                    "type": "div",
+                    "left": {
+                      "type": "sub",
+                      "left": 1,
+                      "right": {
+                        "type": "storage",
+                        "storage": "gamma.math",
+                        "path": "input"
+                      }
+                    },
+                    "right": 2.0
+                  },
+                  "right": 0.25
+                }
+              }
+            ]
+          }
+        },
+        "on_false": {
+          "type": "conditional",
+          "condition": {
+            "type": "float_value_check",
+            "value": {
+              "type": "storage",
+              "storage": "gamma.math",
+              "path": "input"
+            },
+            "test": {
+              "min": -42
+            }
+          },
+          "on_true": {
+            "type": "div",
+            "left": {
+              "type": "div",
+              "left": {
+                "type": "div",
+                "left": 1,
+                "right": {
+                  "type": "mul",
+                  "inputs": [
+                    {
+                      "type": "pow",
+                      "base": -1,
+                      "exponent": {
+                        "type": "round",
+                        "input": {
+                          "type": "storage",
+                          "storage": "gamma.math",
+                          "path": "input"
+                        }
+                      }
+                    },
+                    {
+                      "type": "add",
+                      "inputs": [
+                        {
+                          "type": "sub",
+                          "left": {
+                            "type": "storage",
+                            "storage": "gamma.math",
+                            "path": "input"
+                          },
+                          "right": {
+                            "type": "round",
+                            "input": {
+                              "type": "storage",
+                              "storage": "gamma.math",
+                              "path": "input"
+                            }
+                          }
+                        },
+                        {
+                          "type": "mul",
+                          "inputs": [
+                            {
+                              "type": "pow",
+                              "base": {
+                                "type": "sub",
+                                "left": {
+                                  "type": "storage",
+                                  "storage": "gamma.math",
+                                  "path": "input"
+                                },
+                                "right": {
+                                  "type": "round",
+                                  "input": {
+                                    "type": "storage",
+                                    "storage": "gamma.math",
+                                    "path": "input"
+                                  }
+                                }
+                              },
+                              "exponent": 3
+                            },
+                            {
+                              "type": "sub",
+                              "left": {
+                                "type": "mul",
+                                "inputs": [
+                                  {
+                                    "type": "pow",
+                                    "base": {
+                                      "type": "sub",
+                                      "left": {
+                                        "type": "storage",
+                                        "storage": "gamma.math",
+                                        "path": "input"
+                                      },
+                                      "right": {
+                                        "type": "round",
+                                        "input": {
+                                          "type": "storage",
+                                          "storage": "gamma.math",
+                                          "path": "input"
+                                        }
+                                      }
+                                    },
+                                    "exponent": 2
+                                  },
+                                  {
+                                    "type": "sub",
+                                    "left": {
+                                      "type": "mul",
+                                      "inputs": [
+                                        {
+                                          "type": "pow",
+                                          "base": {
+                                            "type": "sub",
+                                            "left": {
+                                              "type": "storage",
+                                              "storage": "gamma.math",
+                                              "path": "input"
+                                            },
+                                            "right": {
+                                              "type": "round",
+                                              "input": {
+                                                "type": "storage",
+                                                "storage": "gamma.math",
+                                                "path": "input"
+                                              }
+                                            }
+                                          },
+                                          "exponent": 2
+                                        },
+                                        {
+                                          "type": "sub",
+                                          "left": {
+                                            "type": "mul",
+                                            "inputs": [
+                                              {
+                                                "type": "pow",
+                                                "base": {
+                                                  "type": "sub",
+                                                  "left": {
+                                                    "type": "storage",
+                                                    "storage": "gamma.math",
+                                                    "path": "input"
+                                                  },
+                                                  "right": {
+                                                    "type": "round",
+                                                    "input": {
+                                                      "type": "storage",
+                                                      "storage": "gamma.math",
+                                                      "path": "input"
+                                                    }
+                                                  }
+                                                },
+                                                "exponent": 2
+                                              },
+                                              {
+                                                "type": "sub",
+                                                "left": {
+                                                  "type": "mul",
+                                                  "inputs": [
+                                                    {
+                                                      "type": "pow",
+                                                      "base": {
+                                                        "type": "sub",
+                                                        "left": {
+                                                          "type": "storage",
+                                                          "storage": "gamma.math",
+                                                          "path": "input"
+                                                        },
+                                                        "right": {
+                                                          "type": "round",
+                                                          "input": {
+                                                            "type": "storage",
+                                                            "storage": "gamma.math",
+                                                            "path": "input"
+                                                          }
+                                                        }
+                                                      },
+                                                      "exponent": 2
+                                                    },
+                                                    {
+                                                      "type": "sub",
+                                                      "left": {
+                                                        "type": "mul",
+                                                        "inputs": [
+                                                          {
+                                                            "type": "pow",
+                                                            "base": {
+                                                              "type": "sub",
+                                                              "left": {
+                                                                "type": "storage",
+                                                                "storage": "gamma.math",
+                                                                "path": "input"
+                                                              },
+                                                              "right": {
+                                                                "type": "round",
+                                                                "input": {
+                                                                  "type": "storage",
+                                                                  "storage": "gamma.math",
+                                                                  "path": "input"
+                                                                }
+                                                              }
+                                                            },
+                                                            "exponent": 2
+                                                          },
+                                                          0.00014842879303107092
+                                                        ]
+                                                      },
+                                                      "right": 0.0023460810354558226
+                                                    }
+                                                  ]
+                                                },
+                                                "right": -0.02614784781765479
+                                              }
+                                            ]
+                                          },
+                                          "right": 0.1907518241220842
+                                        }
+                                      ]
+                                    },
+                                    "right": -0.8117424252833535
+                                  }
+                                ]
+                              },
+                              "right": 1.6449340668482264
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              "right": {
+                "type": "mul",
+                "inputs": [
+                  {
+                    "type": "mul",
+                    "inputs": [
+                      {
+                        "type": "mul",
+                        "inputs": [
+                          {
+                            "type": "div",
+                            "left": {
+                              "type": "sub",
+                              "left": {
+                                "type": "mul",
+                                "inputs": [
+                                  {
+                                    "type": "sub",
+                                    "left": {
+                                      "type": "mul",
+                                      "inputs": [
+                                        {
+                                          "type": "sub",
+                                          "left": {
+                                            "type": "mul",
+                                            "inputs": [
+                                              {
+                                                "type": "sub",
+                                                "left": {
+                                                  "type": "mul",
+                                                  "inputs": [
+                                                    {
+                                                      "type": "sub",
+                                                      "left": {
+                                                        "type": "mul",
+                                                        "inputs": [
+                                                          2.5066285851525696,
+                                                          {
+                                                            "type": "sub",
+                                                            "left": -7,
+                                                            "right": {
+                                                              "type": "storage",
+                                                              "storage": "gamma.math",
+                                                              "path": "input"
+                                                            }
+                                                          }
+                                                        ]
+                                                      },
+                                                      "right": -27.51920151974554
+                                                    },
+                                                    {
+                                                      "type": "sub",
+                                                      "left": -7,
+                                                      "right": {
+                                                        "type": "storage",
+                                                        "storage": "gamma.math",
+                                                        "path": "input"
+                                                      }
+                                                    }
+                                                  ]
+                                                },
+                                                "right": -112.25265478836681
+                                              },
+                                              {
+                                                "type": "sub",
+                                                "left": -7,
+                                                "right": {
+                                                  "type": "storage",
+                                                  "storage": "gamma.math",
+                                                  "path": "input"
+                                                }
+                                              }
+                                            ]
+                                          },
+                                          "right": -211.097109302851
+                                        },
+                                        {
+                                          "type": "sub",
+                                          "left": -7,
+                                          "right": {
+                                            "type": "storage",
+                                            "storage": "gamma.math",
+                                            "path": "input"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "right": -182.52489625958944
+                                  },
+                                  {
+                                    "type": "sub",
+                                    "left": -7,
+                                    "right": {
+                                      "type": "storage",
+                                      "storage": "gamma.math",
+                                      "path": "input"
+                                    }
+                                  }
+                                ]
+                              },
+                              "right": -58.52061591769096
+                            },
+                            "right": {
+                              "type": "mul",
+                              "inputs": [
+                                {
+                                  "type": "sub",
+                                  "left": {
+                                    "type": "mul",
+                                    "inputs": [
+                                      {
+                                        "type": "sub",
+                                        "left": {
+                                          "type": "mul",
+                                          "inputs": [
+                                            {
+                                              "type": "sub",
+                                              "left": {
+                                                "type": "mul",
+                                                "inputs": [
+                                                  {
+                                                    "type": "sub",
+                                                    "left": {
+                                                      "type": "sub",
+                                                      "left": -7,
+                                                      "right": {
+                                                        "type": "storage",
+                                                        "storage": "gamma.math",
+                                                        "path": "input"
+                                                      }
+                                                    },
+                                                    "right": -10.0
+                                                  },
+                                                  {
+                                                    "type": "sub",
+                                                    "left": -7,
+                                                    "right": {
+                                                      "type": "storage",
+                                                      "storage": "gamma.math",
+                                                      "path": "input"
+                                                    }
+                                                  }
+                                                ]
+                                              },
+                                              "right": -35.0
+                                            },
+                                            {
+                                              "type": "sub",
+                                              "left": -7,
+                                              "right": {
+                                                "type": "storage",
+                                                "storage": "gamma.math",
+                                                "path": "input"
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        "right": -50.0
+                                      },
+                                      {
+                                        "type": "sub",
+                                        "left": -7,
+                                        "right": {
+                                          "type": "storage",
+                                          "storage": "gamma.math",
+                                          "path": "input"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  "right": -24.0
+                                },
+                                {
+                                  "type": "sub",
+                                  "left": -7,
+                                  "right": {
+                                    "type": "storage",
+                                    "storage": "gamma.math",
+                                    "path": "input"
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "pow",
+                            "base": 6.235149080811617e+27,
+                            "exponent": {
+                              "type": "div",
+                              "left": {
+                                "type": "sub",
+                                "left": {
+                                  "type": "sub",
+                                  "left": -7,
+                                  "right": {
+                                    "type": "storage",
+                                    "storage": "gamma.math",
+                                    "path": "input"
+                                  }
+                                },
+                                "right": -0.9284561350941658
+                              },
+                              "right": -64.0
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "type": "pow",
+                        "base": {
+                          "type": "sub",
+                          "left": {
+                            "type": "sub",
+                            "left": -7,
+                            "right": {
+                              "type": "storage",
+                              "storage": "gamma.math",
+                              "path": "input"
+                            }
+                          },
+                          "right": -0.9284561350941658
+                        },
+                        "exponent": {
+                          "type": "sub",
+                          "left": {
+                            "type": "div",
+                            "left": {
+                              "type": "sub",
+                              "left": -7,
+                              "right": {
+                                "type": "storage",
+                                "storage": "gamma.math",
+                                "path": "input"
+                              }
+                            },
+                            "right": 2.0
+                          },
+                          "right": 0.25
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "pow",
+                    "base": {
+                      "type": "sub",
+                      "left": {
+                        "type": "sub",
+                        "left": -7,
+                        "right": {
+                          "type": "storage",
+                          "storage": "gamma.math",
+                          "path": "input"
+                        }
+                      },
+                      "right": -0.9284561350941658
+                    },
+                    "exponent": {
+                      "type": "sub",
+                      "left": {
+                        "type": "div",
+                        "left": {
+                          "type": "sub",
+                          "left": -7,
+                          "right": {
+                            "type": "storage",
+                            "storage": "gamma.math",
+                            "path": "input"
+                          }
+                        },
+                        "right": 2.0
+                      },
+                      "right": 0.25
+                    }
+                  }
+                ]
+              }
+            },
+            "right": {
+              "type": "mul",
+              "inputs": [
+                {
+                  "type": "sub",
+                  "left": -7,
+                  "right": {
+                    "type": "storage",
+                    "storage": "gamma.math",
+                    "path": "input"
+                  }
+                },
+                {
+                  "type": "sub",
+                  "left": -6,
+                  "right": {
+                    "type": "storage",
+                    "storage": "gamma.math",
+                    "path": "input"
+                  }
+                },
+                {
+                  "type": "sub",
+                  "left": -5,
+                  "right": {
+                    "type": "storage",
+                    "storage": "gamma.math",
+                    "path": "input"
+                  }
+                },
+                {
+                  "type": "sub",
+                  "left": -4,
+                  "right": {
+                    "type": "storage",
+                    "storage": "gamma.math",
+                    "path": "input"
+                  }
+                },
+                {
+                  "type": "sub",
+                  "left": -3,
+                  "right": {
+                    "type": "storage",
+                    "storage": "gamma.math",
+                    "path": "input"
+                  }
+                },
+                {
+                  "type": "sub",
+                  "left": -2,
+                  "right": {
+                    "type": "storage",
+                    "storage": "gamma.math",
+                    "path": "input"
+                  }
+                },
+                {
+                  "type": "sub",
+                  "left": -1,
+                  "right": {
+                    "type": "storage",
+                    "storage": "gamma.math",
+                    "path": "input"
+                  }
+                },
+                {
+                  "type": "sub",
+                  "left": 0,
+                  "right": {
+                    "type": "storage",
+                    "storage": "gamma.math",
+                    "path": "input"
+                  }
+                }
+              ]
+            }
+          },
+          "on_false": 0
+        }
+      }
+    }
+  }
+}

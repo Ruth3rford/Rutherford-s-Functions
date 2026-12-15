@@ -1,0 +1,66 @@
+{
+  "type": "add",
+  "inputs": [
+    {
+      "type": "mul",
+      "inputs": [
+        {
+          "type": "div",
+          "left": {
+            "type": "pow",
+            "base": 6.235148841753849e+27,
+            "exponent": {
+              "type": "div",
+              "left": {
+                "type": "abs",
+                "input": {
+                  "type": "storage",
+                  "storage": "minecraft:trig.math",
+                  "path": "input"
+                }
+              },
+              "right": 128.0
+            }
+          },
+          "right": 2.0
+        },
+        {
+          "type": "pow",
+          "base": 6.235148841753849e+27,
+          "exponent": {
+            "type": "div",
+            "left": {
+              "type": "abs",
+              "input": {
+                "type": "storage",
+                "storage": "minecraft:trig.math",
+                "path": "input"
+              }
+            },
+            "right": 128.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "div",
+      "left": {
+        "type": "pow",
+        "base": 6.235148841753849e+27,
+        "exponent": {
+          "type": "div",
+          "left": {
+            "type": "abs",
+            "input": {
+              "type": "storage",
+              "storage": "minecraft:trig.math",
+              "path": "input"
+            }
+          },
+          "right": -64.0
+        }
+      },
+      "right": 2.0
+    }
+  ]
+}
